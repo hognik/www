@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lokal att hyra – Törnlundsgatan 24D, Fålhagen, Uppsala</title>
+<meta name="description" content="Ljus lokal på 42 kvm i Fålhagen, Uppsala. Flera avskilda rum, kök och eget badrum med dusch. Törnlundsgatan 24D.">
+<meta property="og:title" content="Lokal att hyra – Törnlundsgatan 24D, Uppsala">
+<meta property="og:description" content="Ljus lokal på 42 kvm i Fålhagen med flera rum, kök och eget badrum.">
+<meta property="og:image" content="img/img_4279.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#faf7f2; --paper:#fff; --ink:#23211e; --muted:#6b655c;
+    --line:#e7e1d7; --accent:#9a5b34; --accent-soft:#f3e7dc;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;display:block}
+  a{color:var(--accent)}
+  h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15;margin:0 0 .5em}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:20;background:rgba(250,247,242,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+  nav .brand{font-family:Fraunces,Georgia,serif;font-weight:600;text-decoration:none;color:var(--ink)}
+  nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0}
+  nav ul a{color:var(--muted);text-decoration:none;font-size:15px}
+  nav ul a:hover{color:var(--ink)}
+  @media (max-width:700px){nav ul{display:none}}
+
+  /* hero */
+  .hero{position:relative;min-height:78vh;display:flex;align-items:flex-end;color:#fff;overflow:hidden}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 30%,rgba(0,0,0,.62))}
+  .hero .wrap{position:relative;z-index:1;padding-bottom:56px;width:100%}
+  .tag{display:inline-block;background:var(--accent);color:#fff;font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;margin-bottom:18px}
+  .hero h1{font-size:clamp(36px,6vw,64px);max-width:14ch;margin-bottom:.25em}
+  .hero p{font-size:clamp(17px,2vw,20px);margin:0;opacity:.95}
+
+  /* facts */
+  .facts{display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);margin-top:-40px;position:relative;z-index:2;box-shadow:0 10px 30px rgba(0,0,0,.06)}
+  .facts div{padding:22px 24px;border-right:1px solid var(--line)}
+  .facts div:last-child{border-right:0}
+  .facts small{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+  .facts strong{font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600}
+  @media (max-width:800px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+  section{padding:80px 0}
+  .eyebrow{color:var(--accent);font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+  h2{font-size:clamp(28px,4vw,40px)}
+
+  /* intro */
+  .intro{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+  .intro .lead{font-size:20px}
+  .features{list-style:none;padding:24px 26px;margin:0;background:var(--accent-soft);border-radius:var(--radius)}
+  .features li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid rgba(154,91,52,.15)}
+  .features li:last-child{border-bottom:0}
+  .features li::before{content:"";position:absolute;left:2px;top:17px;width:12px;height:7px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+  @media (max-width:860px){.intro{grid-template-columns:1fr;gap:32px}}
+
+  /* walkthrough */
+  .tour{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .steps{display:grid;gap:56px;margin-top:40px}
+  .step{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .step:nth-child(even) .step-img{order:2}
+  .step-img{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3;cursor:zoom-in}
+  .step-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .step-img:hover img{transform:scale(1.03)}
+  .step .num{font-family:Fraunces,Georgia,serif;color:var(--accent);font-size:15px;font-weight:600}
+  .step h3{font-size:26px}
+  .step p{color:var(--muted);margin:0}
+  @media (max-width:760px){.step{grid-template-columns:1fr;gap:18px}.step:nth-child(even) .step-img{order:0}}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:32px}
+  .gallery button{all:unset;cursor:zoom-in;border-radius:10px;overflow:hidden;aspect-ratio:1;position:relative}
+  .gallery button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  .gallery img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+  .gallery button:hover img{transform:scale(1.05)}
+  @media (max-width:760px){.gallery{grid-template-columns:repeat(2,1fr)}}
+
+  /* video + map */
+  .media{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:start}
+  .video{width:min(340px,100%);aspect-ratio:9/16;border-radius:var(--radius);overflow:hidden;background:#000}
+  .video iframe,.map iframe{width:100%;height:100%;border:0;display:block}
+  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);height:100%;min-height:420px;background:#eee}
+  @media (max-width:760px){.media{grid-template-columns:1fr}.video{margin:0 auto}}
+
+  /* contact */
+  .contact{background:var(--ink);color:#f4efe8}
+  .contact .box{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:28px}
+  .contact h2{color:#fff}
+  .contact p{color:#cfc7bb;margin:0}
+  .btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:14px 26px;border-radius:999px;font-weight:600}
+  .btn:hover{background:#82492a}
+  footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;background:rgba(15,13,11,.94);display:none;align-items:center;justify-content:center;z-index:100}
+  .lb.open{display:flex}
+  .lb img{max-width:92vw;max-height:84vh;border-radius:6px}
+  .lb figcaption{position:absolute;bottom:22px;left:0;right:0;text-align:center;color:#ddd;font-size:15px}
+  .lb button{position:absolute;background:rgba(255,255,255,.1);border:0;color:#fff;width:52px;height:52px;border-radius:50%;font-size:26px;cursor:pointer}
+  .lb button:hover{background:rgba(255,255,255,.22)}
+  .lb .close{top:18px;right:18px}
+  .lb .prev{left:18px;top:50%;transform:translateY(-50%)}
+  .lb .next{right:18px;top:50%;transform:translateY(-50%)}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Törnlundsgatan 24D</a>
+    <ul>
+      <li><a href="#om">Om lokalen</a></li>
+      <li><a href="#rundtur">Rundtur</a></li>
+      <li><a href="#bilder">Bilder</a></li>
+      <li><a href="#lage">Video &amp; läge</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <img src="img/img_4279.jpg" alt="Entrén till Törnlundsgatan 24D med trappa och uteplats">
+  <div class="wrap">
+    <span class="tag">Lokal att hyra</span>
+    <h1>Ljus lokal i Fålhagen</h1>
+    <p>Törnlundsgatan 24D, 754 25 Uppsala</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="facts">
+    <div><small>Yta</small><strong>42 kvm</strong></div>
+    <div><small>Område</small><strong>Fålhagen</strong></div>
+    <div><small>Kök</small><strong>Ja</strong></div>
+    <div><small>Badrum</small><strong>Dusch &amp; WC</strong></div>
+  </div>
+</div>
+
+<section id="om">
+  <div class="wrap intro">
+    <div>
+      <div class="eyebrow">Om lokalen</div>
+      <h2>Arbetsyta, pentry och mottagning under samma tak</h2>
+      <p class="lead">Ljus lokal på 42 kvm i Fålhagen, en av Uppsalas mer citynära stadsdelar.</p>
+      <p>Lokalen har en praktisk planlösning med flera avskilda rum, kök och eget badrum – bra förutsättningar för verksamheter som vill kombinera arbetsyta med möjlighet till pentry eller mindre mottagning.</p>
+      <p>Egen entré från gården, med plats för en liten uteplats utanför dörren.</p>
+    </div>
+    <ul class="features">
+      <li>42 kvm, ljus och fräsch</li>
+      <li>Flera avskilda rum</li>
+      <li>Kök med spis, ugn och kyl/frys</li>
+      <li>Eget badrum med dusch, handfat och toalett</li>
+      <li>Egen entré från gården</li>
+      <li>Citynära läge i Fålhagen</li>
+    </ul>
+  </div>
+</section>
+
+<section id="rundtur" class="tour">
+  <div class="wrap">
+    <div class="eyebrow">Rundtur</div>
+    <h2>Så här ser lokalen ut</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-img" data-idx="4"><img src="img/img_4280.jpg" alt="Mindre rum till vänster om entrén" loading="lazy"></div>
+        <div><div class="num">01</div><h3>Entréhall och mindre rum</h3><p>Från entréhallen leder en dörr direkt till vänster in till ett mindre rum – passar som kontor, förråd eller samtalsrum.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-img" data-idx="6"><img src="img/img_4282.jpg" alt="Badrum med dusch, handfat och toalett" loading="lazy"></div>
+        <div><div class="num">02</div><h3>Badrum</h3><p>Två trappsteg upp finns ett badrum med dusch, handfat och toalett.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-img" data-idx="8"><img src="img/img_4286.jpg" alt="Större rum med kök" loading="lazy"></div>
+        <div><div class="num">03</div><h3>Större rum med kök</h3><p>Till höger om hallen ligger ett större rum med kök – diskbänk, spis med ugn, kyl/frys och gott om skåpsplats.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-img" data-idx="10"><img src="img/img_4288.jpg" alt="Ytterligare rum med fönster" loading="lazy"></div>
+        <div><div class="num">04</div><h3>Ytterligare rum</h3><p>Köksrummet leder vidare in till ytterligare ett ljust rum med fönster.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="bilder">
+  <div class="wrap">
+    <div class="eyebrow">Bilder</div>
+    <h2>Alla bilder</h2>
+    <div class="gallery" id="gallery"></div>
+  </div>
+</section>
+
+<section id="lage" style="padding-top:0">
+  <div class="wrap">
+    <div class="eyebrow">Video &amp; läge</div>
+    <h2>Se lokalen och hitta hit</h2>
+    <div class="media" style="margin-top:28px">
+      <div class="video">
+        <iframe src="https://www.youtube-nocookie.com/embed/K5ben3hlJEQ" title="Videovisning av lokalen" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div>
+        <div class="map">
+          <iframe src="https://maps.google.com/maps?q=T%C3%B6rnlundsgatan%2024D%2C%20754%2025%20Uppsala&z=16&output=embed" title="Karta: Törnlundsgatan 24D, Uppsala" loading="lazy"></iframe>
+        </div>
+        <p style="margin-top:14px;color:var(--muted)">Törnlundsgatan 24D, Fålhagen, Uppsala. · <a href="https://youtube.com/shorts/K5ben3hlJEQ" target="_blank" rel="noopener">Öppna videon på YouTube</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kontakt" class="contact">
+  <div class="wrap box">
+    <div>
+      <h2>Intresserad av lokalen?</h2>
+      <!-- TODO: fyll i hyra, tillträde och kontaktuppgifter -->
+      <p>Hör av dig för visning, hyra och tillträde.</p>
+    </div>
+    <a class="btn" href="mailto:?subject=Lokal%20T%C3%B6rnlundsgatan%2024D">Kontakta oss</a>
+  </div>
+</section>
+
+<footer>Törnlundsgatan 24D · 754 25 Uppsala</footer>
+
+<figure class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Bildvisare">
+  <button class="close" aria-label="Stäng">×</button>
+  <button class="prev" aria-label="Föregående bild">‹</button>
+  <img alt="">
+  <button class="next" aria-label="Nästa bild">›</button>
+  <figcaption></figcaption>
+</figure>
+
+<script>
+const photos = [
+  ["img_4279.jpg","Entrén med egen trappa och uteplats"],
+  ["img_4277.jpg","Byggnaden från gården"],
+  ["img_4276.jpg","Gården"],
+  ["img_4275.jpg","Från Törnlundsgatan"],
+  ["img_4280.jpg","Mindre rum till vänster om hallen"],
+  ["img_4281.jpg","Två trappsteg upp till badrummet"],
+  ["img_4282.jpg","Badrum med dusch, handfat och toalett"],
+  ["img_4283.jpg","Vy in mot köket"],
+  ["img_4286.jpg","Större rum med kök"],
+  ["img_4287.jpg","Köksrummet"],
+  ["img_4288.jpg","Ytterligare rum"],
+  ["img_4289.jpg","Genomgång mellan rummen"]
+];
+const g = document.getElementById("gallery");
+photos.forEach(([src,cap],i)=>{
+  const b=document.createElement("button");
+  b.setAttribute("aria-label","Visa bild: "+cap);
+  b.innerHTML=`<img src="img/${src}" alt="${cap}" loading="lazy">`;
+  b.onclick=()=>show(i);
+  g.appendChild(b);
+});
+document.querySelectorAll(".step-img").forEach(el=>el.onclick=()=>show(+el.dataset.idx));
+
+const lb=document.getElementById("lb"), lbImg=lb.querySelector("img"), lbCap=lb.querySelector("figcaption");
+let cur=0;
+function show(i){
+  cur=(i+photos.length)%photos.length;
+  lbImg.src="img/"+photos[cur][0]; lbImg.alt=photos[cur][1];
+  lbCap.textContent=`${photos[cur][1]} (${cur+1}/${photos.length})`;
+  lb.classList.add("open");
+}
+const close=()=>lb.classList.remove("open");
+lb.querySelector(".close").onclick=close;
+lb.querySelector(".prev").onclick=e=>{e.stopPropagation();show(cur-1)};
+lb.querySelector(".next").onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.onclick=e=>{if(e.target===lb)close()};
+document.addEventListener("keydown",e=>{
+  if(!lb.classList.contains("open"))return;
+  if(e.key==="Escape")close();
+  if(e.key==="ArrowLeft")show(cur-1);
+  if(e.key==="ArrowRight")show(cur+1);
+});
+</script>
+</body>
+</html>
